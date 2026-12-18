@@ -1,1 +1,2 @@
 Conclusion
+Recommendation: use clear commit messages and avoid force push on main.
