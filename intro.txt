@@ -1,2 +1,3 @@
 Introduction
 Team Report on Version Control Systems.
+Version control tracks code changes and preserves full project history.
